@@ -65,6 +65,20 @@ The benchmark batches contain copies of the same image. Before running the stron
 2. Generate the training feature table from the 900 training images and fit the logistic regression model.
 3. Run the classification and Dice evaluation cells on the 379 test images.
 
+4. ### Run the filter benchmark from the repository
+
+In a CUDA-enabled environment, generate `photo.raw` at 1022 × 767 pixels
+using the notebook. Run the following command from the repository folder:
+
+```bash
+bash run_benchmark.sh
+```
+
+The script reads the image dimensions and CUDA block size from
+`benchmark.env`, compiles the benchmark, and runs it. The notebook contains
+the steps for the remaining experiments, including the resolution comparison
+and OpenMP scaling.
+
 ## Main results
 
 For a batch of 32 images at 1022 × 767 pixels, OpenMP achieved a **1.97×** speedup and CUDA achieved a **23.64×** speedup for Gaussian filtering. On the 379 ISIC test images, the Python pipeline achieved a **mean Dice score of 0.613** and a **balanced accuracy of 0.587**.
