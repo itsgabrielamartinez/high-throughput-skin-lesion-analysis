@@ -1,5 +1,6 @@
 # High-Throughput Skin-Lesion Analysis
 
+Run the project: https://www.kaggle.com/code/itsgabrielamartinez/hpcfinalreport
 This project analyzes dermoscopic images from ISIC 2016. The Python pipeline performs color normalization, hair artifact reduction, lesion segmentation, feature extraction, and benign-versus-malignant classification. A separate benchmark compares sequential C++, OpenMP, and CUDA implementations of a 5 × 5 Gaussian blur.
 
 ## Environment
